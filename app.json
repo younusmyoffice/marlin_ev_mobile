@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "EV Components",
+    "slug": "ev-mobile-components",
+    "scheme": "evmobile",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSBluetoothAlwaysUsageDescription": "This app uses Bluetooth to read battery information.",
+        "NSBluetoothPeripheralUsageDescription": "Bluetooth is required to connect to the EV battery."
+      }
+    },
+    "android": {
+      "package": "com.ev.mobile",
+      "versionCode": 1,
+      "permissions": [
+        "BLUETOOTH",
+        "BLUETOOTH_ADMIN",
+        "BLUETOOTH_CONNECT",
+        "BLUETOOTH_SCAN",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "plugins": [],
+    "web": {},
+    "extra": {
+      "eas": {
+        "projectId": "f969569f-e359-4d33-baa3-626671dc0d88"
+      }
+    }
+  }
+}
